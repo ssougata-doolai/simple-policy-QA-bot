@@ -15,7 +15,7 @@ and returns the most relevant answer to any question you ask.
 
 | File | Description |
 |------|-------------|
-| `Policy_QA_Bot.ipynb` | Main notebook with all code and explanations |
+| `Simple_Policy_QA_Bot.ipynb` | Main notebook with all code and explanations |
 | `leave_policy.txt` | Leave policy document |
 | `it_policy.txt` | IT policy document |
 | `travel_policy.txt` | Travel policy document |
